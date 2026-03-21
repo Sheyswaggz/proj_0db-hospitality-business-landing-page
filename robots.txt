@@ -1,0 +1,24 @@
+# Robots.txt for Hospitality Business Landing Page
+# This file controls search engine crawler access to the website
+
+# Allow all search engines to crawl all content
+User-agent: *
+Allow: /
+
+# Specific crawl directives for major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Disallow crawling of specific file types if needed
+# Uncomment the following lines to restrict access to specific paths
+# Disallow: /scripts/
+# Disallow: /styles/
+
+# Sitemap location
+# Sitemap: https://www.hospitalitybusiness.com/sitemap.xml
+
+# Crawl delay (optional - uncomment if needed to prevent server overload)
+# Crawl-delay: 10
