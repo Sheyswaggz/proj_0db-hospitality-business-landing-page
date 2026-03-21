@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +9,15 @@
   <title>Premium Hospitality Services | Your Trusted Partner</title>
 
   <link rel="stylesheet" href="styles/main.css">
+
+  <noscript>
+    <style>
+      .no-js [data-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -234,7 +243,7 @@
         </p>
 
         <div class="contact-content">
-          <form class="contact-form" method="post" action="/submit-contact" novalidate>
+          <form class="contact-form" id="contact-form" method="post" action="https://formspree.io/f/YOUR_FORM_ID" novalidate>
             <div class="form-group">
               <label for="name">
                 Full Name <span class="required" aria-label="required">*</span>
@@ -377,6 +386,6 @@
     </div>
   </footer>
 
-  <script src="scripts/main.js"></script>
+  <script type="module" src="scripts/main.js"></script>
 </body>
 </html>
