@@ -36,3 +36,6 @@ yarn-error.log*
 .cache/
 .temp/
 tmp/
+
+# Claude CLI task files
+arvad_task_files/
