@@ -1,0 +1,158 @@
+{
+  "ci": {
+    "collect": {
+      "numberOfRuns": 3,
+      "startServerCommand": "npx serve . -p 8080",
+      "startServerReadyPattern": "Accepting connections",
+      "url": [
+        "http://localhost:8080/"
+      ],
+      "settings": {
+        "preset": "desktop",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "cpuSlowdownMultiplier": 1
+        },
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "formFactor": "desktop",
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ]
+      }
+    },
+    "assert": {
+      "preset": "lighthouse:recommended",
+      "assertions": {
+        "categories:performance": [
+          "error",
+          {
+            "minScore": 0.9
+          }
+        ],
+        "categories:accessibility": [
+          "error",
+          {
+            "minScore": 0.9
+          }
+        ],
+        "categories:best-practices": [
+          "warn",
+          {
+            "minScore": 0.85
+          }
+        ],
+        "categories:seo": [
+          "warn",
+          {
+            "minScore": 0.9
+          }
+        ],
+        "largest-contentful-paint": [
+          "error",
+          {
+            "maxNumericValue": 2500
+          }
+        ],
+        "first-contentful-paint": [
+          "warn",
+          {
+            "maxNumericValue": 1800
+          }
+        ],
+        "cumulative-layout-shift": [
+          "error",
+          {
+            "maxNumericValue": 0.1
+          }
+        ],
+        "total-blocking-time": [
+          "warn",
+          {
+            "maxNumericValue": 300
+          }
+        ],
+        "speed-index": [
+          "warn",
+          {
+            "maxNumericValue": 3400
+          }
+        ],
+        "interactive": [
+          "warn",
+          {
+            "maxNumericValue": 3800
+          }
+        ],
+        "max-potential-fid": [
+          "warn",
+          {
+            "maxNumericValue": 100
+          }
+        ],
+        "uses-responsive-images": "warn",
+        "offscreen-images": "warn",
+        "unminified-css": "warn",
+        "unminified-javascript": "warn",
+        "unused-css-rules": "off",
+        "modern-image-formats": "warn",
+        "uses-optimized-images": "warn",
+        "uses-text-compression": "warn",
+        "uses-rel-preconnect": "off",
+        "uses-rel-preload": "off",
+        "font-display": "warn",
+        "third-party-summary": "off",
+        "bootup-time": "off",
+        "mainthread-work-breakdown": "off",
+        "dom-size": "warn",
+        "critical-request-chains": "off",
+        "user-timings": "off",
+        "redirects": "warn",
+        "uses-long-cache-ttl": "off",
+        "total-byte-weight": "off",
+        "duplicated-javascript": "warn",
+        "legacy-javascript": "warn",
+        "doctype": "error",
+        "charset": "error",
+        "viewport": "error",
+        "no-document-write": "error",
+        "geolocation-on-start": "error",
+        "notification-on-start": "error",
+        "no-vulnerable-libraries": "error",
+        "password-inputs-can-be-pasted-into": "warn",
+        "image-aspect-ratio": "warn",
+        "image-size-responsive": "warn",
+        "preload-lcp-image": "warn",
+        "valid-source-maps": "off",
+        "inspector-issues": "warn",
+        "csp-xss": "off",
+        "unsized-images": "warn",
+        "html-has-lang": "error",
+        "html-lang-valid": "error",
+        "document-title": "error",
+        "meta-description": "error",
+        "http-status-code": "error",
+        "link-text": "error",
+        "crawlable-anchors": "error",
+        "is-crawlable": "error",
+        "robots-txt": "warn",
+        "tap-targets": "warn",
+        "hreflang": "off",
+        "canonical": "warn",
+        "structured-data": "off"
+      }
+    },
+    "upload": {
+      "target": "temporary-public-storage"
+    }
+  }
+}

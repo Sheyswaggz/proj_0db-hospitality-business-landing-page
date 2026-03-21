@@ -7,6 +7,8 @@
 import { initAnimations } from './animations.js';
 import { initInteractions } from './interactions.js';
 import { initNavigation } from './navigation.js';
+import { initPerformance } from './performance.js';
+import { initAccessibility } from './accessibility.js';
 
 /**
  * Application configuration
@@ -176,6 +178,8 @@ function initializeModules() {
 
     // Initialize modules in sequence
     const modules = [
+      { name: 'Performance', init: initPerformance },
+      { name: 'Accessibility', init: initAccessibility },
       { name: 'Animations', init: initAnimations },
       { name: 'Interactions', init: initInteractions },
       { name: 'Navigation', init: initNavigation }
