@@ -1,104 +1,173 @@
-/* Placeholder CSS - Will be fully implemented in subsequent tasks */
+/* Main CSS - Import all stylesheets in correct cascade order */
 
-/* CSS Custom Properties for colors and typography */
-:root {
-  --color-primary: #2c5282;
-  --color-primary-dark: #1a365d;
-  --color-secondary: #718096;
-  --color-text: #1a202c;
-  --color-text-light: #4a5568;
-  --color-background: #ffffff;
-  --color-background-alt: #f7fafc;
-  --color-border: #e2e8f0;
+/*
+ * Import Order:
+ * 1. Base - CSS Custom Properties, Reset, Typography
+ * 2. Components - Reusable UI elements
+ * 3. Layout - Responsive grid systems and section layouts
+ * 4. Animations - Keyframes and transitions
+ */
 
-  --font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
-  --font-size-base: 1rem;
-  --line-height-base: 1.6;
+/* Base Styles - Foundation */
+@import url("base.css");
 
-  --spacing-xs: 0.5rem;
-  --spacing-sm: 1rem;
-  --spacing-md: 1.5rem;
-  --spacing-lg: 2rem;
-  --spacing-xl: 3rem;
-}
+/* Component Styles - Reusable UI Elements */
+@import url("components.css");
 
-/* Basic Reset */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+/* Layout Styles - Grid Systems and Responsive Layouts */
+@import url("layout.css");
 
-/* Base Typography */
-body {
-  font-family: var(--font-family-base);
-  font-size: var(--font-size-base);
-  line-height: var(--line-height-base);
-  color: var(--color-text);
-  background-color: var(--color-background);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
+/* Animation Styles - Transitions and Keyframes */
+@import url("animations.css");
 
-/* Skip Link for Accessibility */
-.skip-link {
+/* Global Utility Styles */
+.visually-hidden {
   position: absolute;
-  top: -40px;
-  left: 0;
-  background: var(--color-primary);
-  color: white;
-  padding: 8px;
-  text-decoration: none;
-  z-index: 100;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
 }
 
-.skip-link:focus {
-  top: 0;
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
 }
 
-/* Basic responsive images */
-img {
-  max-width: 100%;
-  height: auto;
+/* Text Alignment Utilities */
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* Display Utilities */
+.d-none {
+  display: none;
+}
+
+.d-block {
   display: block;
 }
 
-/* Links */
-a {
-  color: var(--color-primary);
-  text-decoration: none;
+.d-inline {
+  display: inline;
 }
 
-a:hover {
-  text-decoration: underline;
-}
-
-/* Buttons */
-.btn {
+.d-inline-block {
   display: inline-block;
-  padding: 0.75rem 1.5rem;
-  border: none;
-  border-radius: 4px;
-  font-size: 1rem;
-  font-weight: 500;
-  text-align: center;
-  cursor: pointer;
-  transition: all 0.3s ease;
 }
 
-.btn-primary {
-  background-color: var(--color-primary);
-  color: white;
+.d-flex {
+  display: flex;
 }
 
-.btn-primary:hover {
-  background-color: var(--color-primary-dark);
-  text-decoration: none;
+.d-grid {
+  display: grid;
 }
 
-/* Utility class for required fields */
-.required {
-  color: #e53e3e;
+/* Overflow Utilities */
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.overflow-auto {
+  overflow: auto;
+}
+
+.overflow-scroll {
+  overflow: scroll;
+}
+
+/* Position Utilities */
+.position-relative {
+  position: relative;
+}
+
+.position-absolute {
+  position: absolute;
+}
+
+.position-fixed {
+  position: fixed;
+}
+
+.position-sticky {
+  position: sticky;
+}
+
+/* Width and Height Utilities */
+.w-full {
+  width: 100%;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.w-auto {
+  width: auto;
+}
+
+.h-auto {
+  height: auto;
+}
+
+/* Margin Auto Utilities */
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.my-auto {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+/* Responsive Visibility Utilities */
+@media (width < 640px) {
+  .hidden-mobile {
+    display: none;
+  }
+}
+
+@media (width >= 640px) {
+  .visible-mobile-only {
+    display: none;
+  }
+}
+
+@media (width < 768px) {
+  .hidden-tablet {
+    display: none;
+  }
+}
+
+@media (width >= 768px) {
+  .visible-tablet-only {
+    display: none;
+  }
+}
+
+@media (width < 1024px) {
+  .hidden-desktop {
+    display: none;
+  }
+}
+
+@media (width >= 1024px) {
+  .visible-desktop-only {
+    display: none;
+  }
 }
