@@ -1,0 +1,26 @@
+{
+  "name": "hospitality-business-landing-page",
+  "version": "1.0.0",
+  "description": "A professional landing page for a hospitality business designed to showcase services and enable customer contact",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx serve .",
+    "validate": "html-validate index.html",
+    "lint:html": "htmlhint index.html"
+  },
+  "keywords": [
+    "landing-page",
+    "hospitality",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "html-validate": "^8.0.0",
+    "htmlhint": "^1.1.4",
+    "serve": "^14.0.0"
+  }
+}
