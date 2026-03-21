@@ -10,6 +10,9 @@
     "lint:html": "htmlhint index.html",
     "lint:css": "stylelint \"styles/**/*.css\"",
     "lint:css:fix": "stylelint \"styles/**/*.css\" --fix",
+    "lint:js": "eslint \"scripts/**/*.js\"",
+    "lint:js:fix": "eslint \"scripts/**/*.js\" --fix",
+    "lint": "npm run lint:html && npm run lint:css && npm run lint:js",
     "validate:css": "css-validator styles/main.css"
   },
   "keywords": [
@@ -23,6 +26,7 @@
   "license": "MIT",
   "devDependencies": {
     "css-validator": "^2.0.2",
+    "eslint": "^8.57.0",
     "html-validate": "^8.0.0",
     "htmlhint": "^1.1.4",
     "serve": "^14.0.0",
